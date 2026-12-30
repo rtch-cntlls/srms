@@ -6,6 +6,15 @@ A web application for managing student Form 137 permanent records. It helps orga
   <img src="public/readme.png" alt="SRMS - Form 137 Student Records Management System" width="100%" />
 </p>
 
+## 📌 Project Information
+
+| **Detail** | **Description** |
+|---|---|
+| Project Category | Full-Stack Web Application |
+| Application | Student Records Management System |
+| Developed | April - December 2026 |
+| Platform | Web Application |
+
 ## Features
 
 - **Student Records Management** – Add, view, update, and manage student records.
